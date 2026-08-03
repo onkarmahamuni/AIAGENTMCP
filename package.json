@@ -1,0 +1,15 @@
+{
+  "name": "aiagentmcp-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "mcp:smoke": "node scripts/playwright-mcp-smoke.mjs",
+    "mcp:demo": "node scripts/playwright-mcp-demo.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0"
+  }
+}
